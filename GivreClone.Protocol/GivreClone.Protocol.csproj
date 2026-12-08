@@ -9,7 +9,7 @@
 
  <!-- Reutilise le moteur MITM+codec de GivreProxy (repo voisin sous GivreSuite). -->
  <ItemGroup>
- <ProjectReference Include="..\..\GivreProxy\GivreCore\GivreCore.csproj" />
+ <ProjectReference Include="..\shims\GivreCore\GivreCore.csproj" />
  </ItemGroup>
 
  <!-- Migration protobuf: runtime Google.Protobuf. Les classes sont PRE-GENEREES

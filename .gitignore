@@ -37,3 +37,9 @@ artifacts/game-data-review/
 # Dumps crash/hang du processus de tests local : ne pas publier de mémoire.
 **/TestResults/
 .nativestage/
+shims/
+bin/
+obj/
+*.bak
+build.log
+givre-linux-*.patch

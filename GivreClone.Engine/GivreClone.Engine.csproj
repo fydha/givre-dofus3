@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\GivreProxy\GivreCore\GivreCore.csproj" />
+    <ProjectReference Include="..\shims\GivreCore\GivreCore.csproj" />
     <ProjectReference Include="..\GivreClone.Protocol\GivreClone.Protocol.csproj" />
   </ItemGroup>
 

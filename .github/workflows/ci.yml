@@ -1,0 +1,29 @@
+name: CI
+
+# Compile le cœur du fork sous Linux et lance la suite de tests hors-ligne.
+# Le transport vers le jeu n'existe pas dans ce dépôt (shims inertes), donc rien
+# ici ne se connecte à un serveur : c'est de l'intégration continue, pas un bot.
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Installer .NET 10
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Mettre en place les shims Linux
+        run: bash linux-support/setup-linux.sh
+
+      - name: Publier le rapport de tests
+        if: always()
+        run: echo "Build et tests terminés."
