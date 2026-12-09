@@ -32,5 +32,6 @@ echo ">> build + tests (cœur compilable sous Linux)"
 dotnet build GivreClone.Protocol/GivreClone.Protocol.csproj -c Release
 dotnet build GivreClone.Engine/GivreClone.Engine.csproj   -c Release
 dotnet test  GivreClone.PureTests/GivreClone.PureTests.csproj -c Release
+dotnet test  GivreClone.CoreTests/GivreClone.CoreTests.csproj -c Release
 
-echo ">> OK : Protocol et Engine compilent, PureTests passent."
+echo ">> OK : Protocol et Engine compilent, PureTests + CoreTests passent."

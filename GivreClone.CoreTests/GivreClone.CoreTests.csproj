@@ -1,0 +1,89 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NoWarn>$(NoWarn);CS0169;CS0649;CS8618</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\\GivreClone.Tests\\ReadonlyDiagnosticPresets20261101Tests.cs" Link="ReadonlyDiagnosticPresets20261101Tests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\NavigationProbeTests.cs" Link="NavigationProbeTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\ClientAutoPassPolicyTests.cs" Link="ClientAutoPassPolicyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\MapPathfinderRecoveryPerformanceTests.cs" Link="MapPathfinderRecoveryPerformanceTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\SightTargetPolicyTests.cs" Link="SightTargetPolicyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\SpellChoicePlannerTests.cs" Link="SpellChoicePlannerTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\WorldGraphTests.cs" Link="WorldGraphTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\TestSetup.cs" Link="TestSetup.cs" />
+    <Compile Include="..\\GivreClone.Tests\\ResumableRouteRecoveryTests.cs" Link="ResumableRouteRecoveryTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\CharacterSelectionQueueTests.cs" Link="CharacterSelectionQueueTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\MovementEchoPolicyTests.cs" Link="MovementEchoPolicyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\ResumableRouteBenchmarkTests.cs" Link="ResumableRouteBenchmarkTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\TreasureFightPolicyTests.cs" Link="TreasureFightPolicyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\ZaapKnownListReaderTests.cs" Link="ZaapKnownListReaderTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\QuestCriteriaParserSecurityTests.cs" Link="QuestCriteriaParserSecurityTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LocalizationResourceTests.cs" Link="LocalizationResourceTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\MappingScan.cs" Link="MappingScan.cs" />
+    <Compile Include="..\\GivreClone.Tests\\SmithSessionBudgetTests.cs" Link="SmithSessionBudgetTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\ChallengeFinishPolicyTests.cs" Link="ChallengeFinishPolicyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\FakeBotContext.cs" Link="FakeBotContext.cs" />
+    <Compile Include="..\\GivreClone.Tests\\StatueMovementPolicyTests.cs" Link="StatueMovementPolicyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\MoveRefusalBreakerTests.cs" Link="MoveRefusalBreakerTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\CastCellTieBreakTests.cs" Link="CastCellTieBreakTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\SocketLaunchConfigurationTests.cs" Link="SocketLaunchConfigurationTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\MeasuredSessionEconomics20261101Tests.cs" Link="MeasuredSessionEconomics20261101Tests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LineOfSightRegressionTests.cs" Link="LineOfSightRegressionTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\ItemBindingTests.cs" Link="ItemBindingTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\PodAuthoritativeTests.cs" Link="PodAuthoritativeTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\MinerbotMinerRouteSafetyTests.cs" Link="MinerbotMinerRouteSafetyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\EngagementCooldownTests.cs" Link="EngagementCooldownTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\MappingContractTests.cs" Link="MappingContractTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\ReloginHookRedirectTests.cs" Link="ReloginHookRedirectTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\BehaviouralCircuitBreakerTests.cs" Link="BehaviouralCircuitBreakerTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\SmithMeasuredPlannerTests.cs" Link="SmithMeasuredPlannerTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaCompatTests.cs" Link="LuaCompatTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\SocketGameCommandsContractTests.cs" Link="SocketGameCommandsContractTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\RegenerationPolicyTests.cs" Link="RegenerationPolicyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\BastionbotFarmSafetyTests.cs" Link="BastionbotFarmSafetyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\NavigationSafetyTests.cs" Link="NavigationSafetyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\BanGateTests.cs" Link="BanGateTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\MarketInsightsSourceContractTests.cs" Link="MarketInsightsSourceContractTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\SmithMagicSessionBudgetTests.cs" Link="SmithMagicSessionBudgetTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\ZoneRoutingTests.cs" Link="ZoneRoutingTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\SmithWorkPolicyTests.cs" Link="SmithWorkPolicyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\MZP0RecoveryJournalTests.cs" Link="MZP0RecoveryJournalTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\SpellModifierSetTests.cs" Link="SpellModifierSetTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\OrderedCharacteristicPolicyTests.cs" Link="OrderedCharacteristicPolicyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\TemplarbotTempleSafetyTests.cs" Link="TemplarbotTempleSafetyTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\HdvOfflineSalesMappingTests.cs" Link="HdvOfflineSalesMappingTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\SocketTransportRegressionTests.cs" Link="SocketTransportRegressionTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\LuaArgsParserTests.cs" Link="LuaTooling/LuaArgsParserTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\LuaLinterTests.cs" Link="LuaTooling/LuaLinterTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\LuaFoldingTests.cs" Link="LuaTooling/LuaFoldingTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\HourlyYieldTemplateTests.cs" Link="LuaTooling/HourlyYieldTemplateTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\LuaApiCatalogTests.cs" Link="LuaTooling/LuaApiCatalogTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\PrudentRankingTemplateTests.cs" Link="LuaTooling/PrudentRankingTemplateTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\LuaFormatterTests.cs" Link="LuaTooling/LuaFormatterTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\HdvScanTemplateTests.cs" Link="LuaTooling/HdvScanTemplateTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\LuaToolingTestData.cs" Link="LuaTooling/LuaToolingTestData.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\ShortGatherTemplateTests.cs" Link="LuaTooling/ShortGatherTemplateTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\LuaCallContextTests.cs" Link="LuaTooling/LuaCallContextTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\LuaLexerTests.cs" Link="LuaTooling/LuaLexerTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\LuaToolingPerfTests.cs" Link="LuaTooling/LuaToolingPerfTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\LuaContentTests.cs" Link="LuaTooling/LuaContentTests.cs" />
+    <Compile Include="..\\GivreClone.Tests\\LuaTooling\\LuaErrorLocationParserTests.cs" Link="LuaTooling/LuaErrorLocationParserTests.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\GivreClone.Protocol\GivreClone.Protocol.csproj" />
+    <ProjectReference Include="..\GivreClone.Engine\GivreClone.Engine.csproj" />
+    <ProjectReference Include="..\shims\GivreCore\GivreCore.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="MoonSharp" Version="2.0.0" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.10" />
+    <PackageReference Include="xunit" Version="2.9.2" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="2.8.2" />
+  </ItemGroup>
+</Project>
